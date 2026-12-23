@@ -570,6 +570,7 @@ export type DealCreateOrConnectWithoutContactInput = {
 
 export type DealCreateManyContactInputEnvelope = {
   data: Prisma.DealCreateManyContactInput | Prisma.DealCreateManyContactInput[]
+  skipDuplicates?: boolean
 }
 
 export type DealUpsertWithWhereUniqueWithoutContactInput = {
@@ -1404,6 +1405,7 @@ export type DealCreateManyArgs<ExtArgs extends runtime.Types.Extensions.Internal
    * The data used to create many Deals.
    */
   data: Prisma.DealCreateManyInput | Prisma.DealCreateManyInput[]
+  skipDuplicates?: boolean
 }
 
 /**
@@ -1422,6 +1424,7 @@ export type DealCreateManyAndReturnArgs<ExtArgs extends runtime.Types.Extensions
    * The data used to create many Deals.
    */
   data: Prisma.DealCreateManyInput | Prisma.DealCreateManyInput[]
+  skipDuplicates?: boolean
   /**
    * Choose, which related nodes to fetch as well
    */

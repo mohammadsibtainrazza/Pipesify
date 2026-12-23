@@ -159,7 +159,7 @@ export function SettingsClient({ username }: { username?: string }) {
 
           <div className="rounded-lg border border-border bg-surface-raised/40 p-3.5">
             <p className="text-xs font-semibold text-muted">Database</p>
-            <p className="mt-0.5 text-sm font-bold text-foreground">SQLite (better-sqlite3)</p>
+            <p className="mt-0.5 text-sm font-bold text-foreground">PostgreSQL (Prisma Postgres)</p>
             <p className="mt-1 text-[11px] text-muted">Prisma 7 Driver Adapter</p>
           </div>
 

@@ -10,7 +10,7 @@ generator client {
 // In Prisma 7 the connection URL lives in prisma.config.ts (via the driver
 // adapter), not here.
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
 }
 
 // The single demo login user. Minimal by design: no roles, no email, no reset.
@@ -21,8 +21,8 @@ model User {
   createdAt    DateTime @default(now())
 }
 
-// SQLite does not support Prisma enums, so `status` is a plain String validated
-// against the app-level constants in src/lib/contact-status.ts.
+// `status` is a plain String validated against the app-level constants in
+// src/lib/contact-status.ts.
 model Contact {
   id        String   @id @default(cuid())
   name      String
@@ -37,7 +37,7 @@ model Contact {
 }
 
 // Pipeline deals shown on the Kanban board. `stage` is a plain String validated
-// against the app-level constants in src/lib/deal-stage.ts (SQLite has no enums).
+// against the app-level constants in src/lib/deal-stage.ts.
 // `position` is a float so a card can be dropped between two others by taking the
 // midpoint of their positions — no full re-indexing needed.
 model Deal {
